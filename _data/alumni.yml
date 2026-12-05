@@ -27,7 +27,7 @@ periods:
             names: 李恩、陳婉柔、Novlika、郭慶宏
 
   - place: { zh: 國立勤益科技大學 NCUT, en: National Chin-Yi University of Technology (NCUT) }
-    years: 2014–2025
+    years: 2014–2024
     groups:
       - title: { zh: 博士後, en: Postdoctoral Researchers }
         list:
@@ -54,9 +54,7 @@ periods:
             names: 林柏儒、許雲齊、林品文、賴芳羽
       - title: { zh: 大學部專題生, en: Undergraduate Researchers }
         list:
-          - year: 2025
-            names: { zh: 陳宥宏、顏已宸、王興聖（轉任臺師大過渡期指導）, en: "陳宥宏、顏已宸、王興聖 (advised during the transition to NTNU)" }
-          - names: 鄭承佐、呂偉梧、李育璇
+          - names: 陳宥宏、顏已宸、王興聖、鄭承佐、呂偉梧、李育璇
 
   - place: { zh: 逢甲大學 FCU, en: Feng Chia University (FCU) }
     years: 2011–2014
