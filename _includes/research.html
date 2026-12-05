@@ -2,10 +2,16 @@
 <p><a class="more" href="{{ D.projects_url }}" target="_blank" rel="noopener">{{ T.projects }} →</a></p>
 {%- for h in D.highlights %}
 <article class="highlight">
-  {%- assign f = site.static_files | where: "path", h.img | first %}{%- if f %}<img src="{{ h.img | relative_url }}" alt="" loading="lazy">{% endif %}
+  {%- assign f = site.static_files | where: "path", h.img | first %}{%- if f %}
+  <figure>
+    <a href="{{ h.img | relative_url }}" target="_blank"><img src="{{ h.img | relative_url }}" alt="{{ h.caption[L] }}" loading="lazy"></a>
+    {%- if h.caption %}<figcaption>{{ h.caption[L] }}</figcaption>{% endif %}
+  </figure>
+  {%- endif %}
   <div>
     <h3>{{ h.title }}</h3>
-    <p>{{ h.summary[L] }}</p>
+    {%- if h.journal %}<p class="journal">{{ h.journal }}</p>{% elsif h.year %}<p class="journal">{{ h.year }}</p>{% endif %}
+    {%- if h.summary %}<p>{{ h.summary[L] }}</p>{% endif %}
     {%- if h.url %}<a class="more" href="{{ h.url }}" target="_blank" rel="noopener">{{ T.read_paper }} →</a>{% endif %}
   </div>
 </article>

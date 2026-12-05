@@ -1,34 +1,98 @@
 projects_url: https://arspb.nstc.gov.tw/NSCWebFront/modules/talentSearch/talentSearch.do?action=initRsm17new&rsNo=f83473e7824c47b190f7430aa8412099&LANG=chi
 
-# 研究亮點：新的放最上面
+# 研究成果：新的放最上面
+# 每篇：title 標題、journal 期刊與卷期、year 年份、url 論文連結、img 示意圖、caption 圖說、summary 簡短說明（中英）
 highlights:
-  - title: Defect-synergetic effect enhanced CO2 photoreduction efficiency of TiO2 nanostructures with Fe dopants
-    url: https://www.sciencedirect.com/science/article/abs/pii/S2213343724004810
-    img: /assets/img/research/fe-tio2.jpg
+  - title: "UV photodegradation of 4-nitrophenol over Ag-decorated ZnO: interfacial charge separation and hydroxyl-radical-dominant oxidation"
+    journal: "Chemical Engineering Journal Advances 27 (2026) 101300"
+    year: "2026"
+    url: "https://doi.org/10.1016/j.ceja.2026.101300"
+    img: "/assets/img/research/2026-ag-zno.jpg"
+    caption: { zh: "UV 光驅動 Ag/ZnO 降解 4-硝基酚的反應機制示意圖", en: "Proposed UV-driven 4-NP photodegradation mechanism over Ag-decorated ZnO" }
     summary:
-      zh: 摻雜鐵（最高 4 wt.%）的 TiO2 維持銳鈦礦結構，並使能隙變窄、載子壽命延長。2 wt.% Fe 樣品的 CO 與 CH4 產率分別約為商用 TiO2 的 1.3 倍與 3.1 倍。
-      en: Fe doping (up to 4 wt.%) keeps TiO2 in the anatase phase while narrowing the band gap and extending carrier lifetime. The 2 wt.% Fe sample yields about 1.3× more CO and 3.1× more CH4 than commercial TiO2.
-  - title: Morphology engineering of novel MnMoO4@NiMoO4 core-shell nanostructure as an electrode material for asymmetric supercapacitor device
-    url: https://authors.elsevier.com/a/1igXJ4x7R2k94O
-    img: /assets/img/research/mnmoo4-nimoo4.jpg
+      zh: "以不同 Ag 含量修飾 ZnO 奈米粒子進行 UV 光降解 4-硝基酚。EPR 分析顯示效能提升主要來自 Ag/ZnO 界面電荷分離與 •OH 主導的氧化；最佳樣品 60 分鐘內去除 98% 4-NP，速率常數約為純 ZnO 的 5.6 倍。"
+      en: "Ag-decorated ZnO nanoparticles for UV photodegradation of 4-nitrophenol. EPR shows the gain comes mainly from Ag/ZnO interfacial charge separation and •OH-dominant oxidation; the best sample removes 98% of 4-NP in 60 min, ~5.6× faster than pristine ZnO."
+
+  - title: "Development of High-Performance Supercapacitor Electrodes Based on CeO2/SiO2/CMK-3 Composites"
+    journal: "Processes 13 (2025) 1766"
+    year: "2025"
+    url: "https://doi.org/10.3390/pr13061766"
+    img: "/assets/img/research/2025-ceo2-cmk3.jpg"
+    caption: { zh: "CMK-3、CeO2/CMK-3 與 CeO2/SiO2/CMK-3 電極的 Ragone 圖", en: "Ragone plot of CMK-3, CeO2/CMK-3 and CeO2/SiO2/CMK-3 electrodes" }
     summary:
-      zh: 在泡沫鎳上成長 MnMoO4@NiMoO4 核殼結構作為無黏著劑電極，組成的非對稱超級電容能量密度約 29 Wh/kg，循環 10,000 次後電容保持率約 90%。
-      en: A binder-free MnMoO4@NiMoO4 core-shell electrode grown on nickel foam gives an asymmetric supercapacitor with about 29 Wh/kg energy density and ~90% capacitance retention after 10,000 cycles.
-  - title: Effect of Ag-doping strategies on the Lewis acid/base behavior of mesoporous TiO2 photocatalyst and its performance in CO2 photoreduction
-    url: https://www.sciencedirect.com/science/article/pii/S2352940723000811
-    img: /assets/img/research/ag-tio2.jpg
+      zh: "結合中孔碳 CMK-3、CeO2 奈米纖維與 SiO2 奈米球製成超級電容電極，比電容達純 CMK-3 的 2.6 倍，在 2500 W/kg 下仍有 26.39 Wh/kg 能量密度，3000 次循環後保持率約 92%。"
+      en: "A CeO2/SiO2/CMK-3 composite supercapacitor electrode with 2.6× the capacitance of pristine CMK-3, 26.39 Wh/kg at 2500 W/kg, and ~92% retention after 3,000 cycles."
+
+  - title: "Faceted-nanorods morphologies V2O5 nanostructures for enhanced CO2 photocatalytic conversion to CH4 under UV irradiation"
+    journal: "Journal of Environmental Chemical Engineering 13 (2025) 115478"
+    year: "2025"
+    url: "https://doi.org/10.1016/j.jece.2025.115478"
+    img: "/assets/img/research/2025-v2o5.jpg"
+    caption: { zh: "V2O5 能帶圖與 CO2 光催化轉化路徑", en: "Proposed V2O5 band diagram and CO2 photocatalytic pathways" }
     summary:
-      zh: 探討銀摻雜方式對中孔 TiO2 表面路易斯酸鹼性質的影響及其與 CO2 還原產物選擇性的關係。最佳的 1% Ag 摻雜觸媒 CH4 選擇性達 96%，產率約為商用 P25 的 11 倍。
-      en: How Ag-doping strategies tune the Lewis acid/base sites of mesoporous TiO2 and thereby the product selectivity of CO2 photoreduction. The optimized 1% Ag catalyst reaches 96% CH4 selectivity and about 11× the yield of commercial P25.
-  - title: Ordered mesoporous photocatalysts for CO2 photoreduction
-    url: https://pubs.rsc.org/en/content/articlehtml/2021/xx/d1ta05643c
-    img: /assets/img/research/ordered-mesoporous.jpg
+      zh: "以溶膠凝膠法製備三種形貌的 V2O5 奈米結構，其中具晶面奈米棒狀 V2O5 的 CH4 產率達 11.85 μmol/g。效能提升來自比表面積增加、V⁴⁺/V⁵⁺ 與氧空缺缺陷、光吸收增強及內建電場。"
+      en: "Sol–gel V2O5 nanostructures with three morphologies; faceted nanorods give the highest CH4 yield (11.85 μmol/g), thanks to larger surface area, V⁴⁺/V⁵⁺ and oxygen-vacancy defects, stronger light absorption and a built-in electric field."
+
+  - title: "Morphology engineering of novel MnMoO4@NiMoO4 core–shell nanostructure as an electrode material for asymmetric supercapacitor device"
+    journal: "Chemical Engineering Journal 485 (2024) 149950"
+    year: "2024"
+    url: "https://doi.org/10.1016/j.cej.2024.149950"
+    img: "/assets/img/research/2024-mnmoo4-nimoo4.jpg"
+    caption: { zh: "泡沫鎳上 MnMoO4@NiMoO4 核殼結構的製備流程與超級電容應用", en: "Fabrication of MnMoO4@NiMoO4 core–shell nanostructures on Ni foam and their supercapacitor application" }
     summary:
-      zh: 即將更新。
-      en: To be updated.
-  - title: Review and prospects of microporous zeolite catalysts for CO2 photoreduction
-    url: https://www.sciencedirect.com/science/article/pii/S2352940721001074
+      zh: "以兩步溶劑熱法在泡沫鎳上成長 MnMoO4@NiMoO4 核殼結構作為無黏著劑電極，比電容達 1160.5 F/g；組成的非對稱超級電容能量密度 29.27 Wh/kg，10,000 次循環後保持率約 90%。"
+      en: "Binder-free MnMoO4@NiMoO4 core–shell electrodes grown on Ni foam deliver 1160.5 F/g; the asymmetric supercapacitor reaches 29.27 Wh/kg with ~90% retention after 10,000 cycles."
+
+  - title: "Defect-synergetic effect enhanced CO2 photoreduction efficiency of TiO2 nanostructures with Fe dopants"
+    journal: "Journal of Environmental Chemical Engineering 12 (2024) 112351"
+    year: "2024"
+    url: "https://doi.org/10.1016/j.jece.2024.112351"
+    img: "/assets/img/research/2024-fe-tio2.jpg"
+    caption: { zh: "Fe 摻雜 TiO2 的能帶圖與 UV 照射下的載子傳遞路徑", en: "Proposed band diagram and charge-carrier pathways of Fe-doped TiO2 under UV irradiation" }
+    summary:
+      zh: "Fe 摻雜使 TiO2 能隙由 3.08 降至 2.35 eV、載子壽命延長，且維持銳鈦礦結構。2 wt% Fe 樣品的 CO 與 CH4 產率分別為商用 P25 的 1.26 與 3.1 倍。"
+      en: "Fe doping narrows the TiO2 band gap from 3.08 to 2.35 eV and extends carrier lifetime while keeping the anatase phase. The 2 wt% Fe sample yields 1.26× more CO and 3.1× more CH4 than commercial P25."
+
+  - title: "Effect of the Ti content and pore size of mesoporous catalysts on CO2 photoreduction"
+    journal: "Journal of Photochemistry & Photobiology A: Chemistry 453 (2024) 115631"
+    year: "2024"
+    url: "https://doi.org/10.1016/j.jphotochem.2024.115631"
+    img: "/assets/img/research/2024-ti-mesoporous.jpg"
+    caption: { zh: "不同孔徑 PT3.0Dy 光觸媒於氣固相 CO2 光還原的 CH4 與 CO 產率", en: "CH4 and CO yields of PT3.0Dy photocatalysts with different pore sizes in gas–solid CO2 photoreduction" }
+    summary:
+      zh: "以有序中孔二氧化矽分散 Ti，探討 Ti 含量與孔徑對 CO2 光還原的影響。僅含 3.0 wt% Ti 即可媲美商用 P25，孔徑約 8 nm 的樣品 CH4、CO 與 CH3OH 產率明顯優於 P25。"
+      en: "Ti dispersed in ordered mesoporous silica: just 3.0 wt% Ti matches commercial P25, and the ~8 nm pore sample clearly outperforms P25 in CH4, CO and CH3OH yields."
+
+  - title: "Nickel molybdate/cobalt molybdate nanoflakes by one-pot synthesis approach for electrochemical detection of antipsychotic drug chlorpromazine in biological and environmental samples"
+    journal: "Journal of Environmental Chemical Engineering 11 (2023) 110121"
+    year: "2023"
+    url: "https://doi.org/10.1016/j.jece.2023.110121"
+    img: "/assets/img/research/2023-ncmo-sensor.jpg"
+    caption: { zh: "NCMO 奈米片的合成流程及其於氯丙嗪電化學檢測的應用", en: "Synthesis of NCMO nanoflakes and their use for electrochemical detection of chlorpromazine" }
+    summary:
+      zh: "以共沉澱法一鍋合成 NiMoO4/CoMoO4 奈米片，修飾電極用於檢測抗精神病藥物氯丙嗪，檢測極限低至 0.007 μM，並成功應用於廢水與尿液樣品。"
+      en: "One-pot NiMoO4/CoMoO4 nanoflakes for electrochemical detection of the antipsychotic drug chlorpromazine, with a detection limit of 0.007 μM, validated in wastewater and urine samples."
+
+  - title: "Effect of Ag-doping strategies on the Lewis acid/base behavior of mesoporous TiO2 photocatalyst and its performance in CO2 photoreduction"
+    year: "2023"
+    url: "https://www.sciencedirect.com/science/article/pii/S2352940723000811"
     img: ""
     summary:
-      zh: 即將更新。
-      en: To be updated.
+      zh: "探討銀摻雜方式對中孔 TiO2 表面路易斯酸鹼性質及 CO2 還原產物選擇性的影響。最佳的 1% Ag 觸媒 CH4 選擇性達 96%，產率約為商用 P25 的 11 倍。"
+      en: "How Ag-doping strategies tune Lewis acid/base sites of mesoporous TiO2 and CO2 photoreduction selectivity. The optimized 1% Ag catalyst reaches 96% CH4 selectivity and ~11× the yield of P25."
+
+  - title: "Ordered mesoporous photocatalysts for CO2 photoreduction"
+    year: "2021"
+    url: "https://pubs.rsc.org/en/content/articlehtml/2021/xx/d1ta05643c"
+    img: ""
+    summary:
+      zh: "即將更新。"
+      en: "To be updated."
+
+  - title: "Review and prospects of microporous zeolite catalysts for CO2 photoreduction"
+    year: "2021"
+    url: "https://www.sciencedirect.com/science/article/pii/S2352940721001074"
+    img: ""
+    summary:
+      zh: "即將更新。"
+      en: "To be updated."
