@@ -1,54 +1,67 @@
-# 實驗室成員。新增成員：複製一個「- name:」區塊貼在對應的組別下並修改。
-# 學生畢業時：把他從這裡刪除，加到 alumni.yml。
+# 實驗室成員（2026/12 更新）
+# 新增成員：複製一個「- name:」區塊貼到對應組別下修改。
+# 學生畢業：從這裡刪除，加到 alumni.yml。
+# img：照片路徑（放在 assets/img/members/），沒有照片會顯示名字第一個字。
+# topic：研究課題，可省略。
 
 groups:
   - title: { zh: 博士後研究員, en: Postdoctoral Researchers }
     people:
       - name: { zh: Chelliah Koventhan 博士, en: Dr. Chelliah Koventhan }
+        level: { zh: 博後, en: Postdoc }
         topic: { zh: 超級電容、氣體感測材料、電化學, en: "Supercapacitors, gas-sensing materials, electrochemistry" }
         img: /assets/img/members/koventhan.jpg
-      - name: { zh: 王治強 博士, en: Dr. 王治強 }
-        topic: { zh: 高熵氧化物、光催化、功能性材料, en: "High-entropy oxides, photocatalysis, functional materials" }
-        img: /assets/img/members/wang-zq.jpg
 
-  - title: { zh: 碩士生（碩二）, en: "M.S. Students (2nd year)" }
+  - title: { zh: 博士班, en: Ph.D. Students }
     people:
-      - name: { zh: 李恩, en: 李恩 }
-        topic: { zh: 鋰離子篩材料開發, en: Development of lithium-ion sieve materials }
-        img: /assets/img/members/li-en.jpg
-      - name: { zh: 陳婉柔, en: 陳婉柔 }
-        topic: { zh: 高熵氧化物, en: High-entropy oxides }
-        img: /assets/img/members/chen-wr.jpg
+      - name: { zh: 張仁豪, en: 張仁豪 }
+        level: { zh: 博一, en: 1st year }
+        img: /assets/img/members/zhang-rh.jpg
+      - name: { zh: 謝獻德, en: 謝獻德 }
+        level: { zh: 博一, en: 1st year }
+        img: /assets/img/members/xie-xd.jpg
+      - name: { zh: Saravanan Ramasamy, en: Saravanan Ramasamy }
+        level: { zh: 博二, en: 2nd year }
+        img: /assets/img/members/ramasamy.jpg
 
-  - title: { zh: 碩士生（碩一）, en: "M.S. Students (1st year)" }
+  - title: { zh: 碩士班, en: M.S. Students }
     people:
-      - name: { zh: Novlika, en: Novlika }
-        topic: { zh: 超級電容, en: Supercapacitors }
-        img: /assets/img/members/novlika.jpg
-      - name: { zh: 許品璿, en: 許品璿 }
-        topic: { zh: 即將更新, en: To be updated }
-        img: /assets/img/members/hsu-px.jpg
-      - name: { zh: 陳柏瑞, en: 陳柏瑞 }
-        topic: { zh: 即將更新, en: To be updated }
-        img: /assets/img/members/chen-br.jpg
-      - name: { zh: 邱彥銨, en: 邱彥銨 }
-        topic: { zh: 即將更新, en: To be updated }
-        img: /assets/img/members/chiu-ya.jpg
+      - name: { zh: 許品瑢, en: 許品瑢 }
+        level: { zh: 碩三, en: 3rd year }
+        img: /assets/img/members/hsu-pr.jpg
+      - name: { zh: 何健民, en: 何健民 }
+        level: { zh: 碩二, en: 2nd year }
+        img: /assets/img/members/he-jm.jpg
+      - name: { zh: 劉栢宏, en: 劉栢宏 }
+        level: { zh: 碩二, en: 2nd year }
+        img: /assets/img/members/liu-bh.jpg
+      - name: { zh: 詹前宏, en: 詹前宏 }
+        level: { zh: 碩二, en: 2nd year }
+        img: /assets/img/members/zhan-qh.jpg
+      - name: { zh: 劉睿承, en: 劉睿承 }
+        level: { zh: 碩一, en: 1st year }
+        img: /assets/img/members/liu-rc.jpg
+      - name: { zh: 林子琪, en: 林子琪 }
+        level: { zh: 碩一, en: 1st year }
+        img: /assets/img/members/lin-zq.jpg
+      - name: { zh: 趙思淳, en: 趙思淳 }
+        level: { zh: 碩一, en: 1st year }
+        img: /assets/img/members/zhao-sc.jpg
 
-  - title: { zh: 碩士生, en: M.S. Student }
+  - title: { zh: 大學部專題生, en: Undergraduate Researchers }
     people:
-      - name: { zh: 郭慶宏, en: 郭慶宏 }
-        topic: { zh: 超級電容, en: Supercapacitors }
-        img: /assets/img/members/kuo-ch.jpg
-
-  - title: { zh: 專題生（大四）, en: "Undergraduate Researchers (Senior)" }
-    people:
-      - name: { zh: 陳宥宏, en: 陳宥宏 }
-        topic: { zh: 光觸媒之汙染物降解研究, en: Photocatalytic degradation of pollutants }
-        img: ""   # 原網站抓到的照片與邱彥銨相同，待確認
-      - name: { zh: 顏已宸, en: 顏已宸 }
-        topic: { zh: 中孔碳/高熵合金超級電容, en: Mesoporous carbon / high-entropy alloy supercapacitors }
-        img: /assets/img/members/yen-yc.jpg
-      - name: { zh: 王興聖, en: 王興聖 }
-        topic: { zh: 微型超級電容設計, en: Micro-supercapacitor design }
-        img: ""
+      - name: { zh: 李冠儀, en: 李冠儀 }
+        level: { zh: 大四, en: Senior }
+        img: /assets/img/members/li-gy.jpg
+      - name: { zh: 林祐賢, en: 林祐賢 }
+        level: { zh: 大四, en: Senior }
+        img: /assets/img/members/lin-yx.jpg
+      - name: { zh: 陳羽彤, en: 陳羽彤 }
+        level: { zh: 大四, en: Senior }
+        img: /assets/img/members/chen-yt.jpg
+      - name: { zh: 莊至翰, en: 莊至翰 }
+        level: { zh: 大四, en: Senior }
+        img: /assets/img/members/zhuang-zh.jpg
+      - name: { zh: 黃約晨, en: 黃約晨 }
+        level: { zh: 大三, en: Junior }
+        img: /assets/img/members/huang-yc.jpg

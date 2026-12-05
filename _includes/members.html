@@ -7,7 +7,8 @@
     <div class="person">
       {%- assign f = site.static_files | where: "path", m.img | first %}{%- if f %}<img src="{{ m.img | relative_url }}" alt="{{ m.name[L] }}" loading="lazy">{% else %}<div class="avatar">{{ m.name[L] | slice: 0 }}</div>{% endif %}
       <h3>{{ m.name[L] }}</h3>
-      <p><span class="label">{{ T.topic }}</span><br>{{ m.topic[L] }}</p>
+      {%- if m.level %}<p class="level">{{ m.level[L] }}</p>{% endif %}
+      {%- if m.topic %}<p><span class="label">{{ T.topic }}</span><br>{{ m.topic[L] }}</p>{% endif %}
     </div>
   {%- endfor %}
   </div>

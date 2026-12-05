@@ -91,3 +91,5 @@ h3{font-size:1.05rem;margin:0 0 6px}
   .highlight{grid-template-columns:1fr}
   .pi-card{flex-direction:column;text-align:center}
 }
+.person p.level{color:var(--accent);font-weight:600;margin-bottom:6px}
+.alumni-note{color:var(--muted);font-size:.9rem}
