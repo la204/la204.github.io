@@ -24,7 +24,7 @@ periods:
           - year: 2026
             names: 陳柏瑞、邱彥銨、林婕鈺
           - year: 2025
-            names: 李恩、陳婉柔、Novlika、郭慶宏
+            names: 郭慶宏
 
   - place: { zh: 國立勤益科技大學 NCUT, en: National Chin-Yi University of Technology (NCUT) }
     years: 2014–2024
@@ -34,6 +34,8 @@ periods:
           - names: Lakshmanan Saravanan
       - title: { zh: 碩士生, en: M.S. Students }
         list:
+          - year: 2025
+            names: 李恩、陳婉柔、Novlika
           - year: 2024
             names: 周青怡、吳子朋、江承桀
           - year: 2023
