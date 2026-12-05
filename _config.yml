@@ -6,6 +6,6 @@ url: ""
 markdown: kramdown
 exclude:
   - README.md
-  - scripts/
+
   - Gemfile
   - Gemfile.lock

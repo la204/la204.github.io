@@ -14,7 +14,7 @@
 {%- endif %}{% endfor %}
 <section>
   <div class="people">
-  {%- for m in D.featured %}{% if m.img != "" %}
+  {%- for m in D.featured %}{% assign f = site.static_files | where: "path", m.img | first %}{% if f %}
     <div class="person">
       <img src="{{ m.img | relative_url }}" alt="{{ m.name }}" loading="lazy">
       <h3>{{ m.name }}</h3>

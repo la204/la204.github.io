@@ -1,6 +1,6 @@
 {%- assign L = page.lang -%}{%- assign T = site.data.i18n[L] -%}{%- assign P = site.data.pi -%}
 <section class="pi-card">
-  {%- if P.photo != "" %}<img class="pi-photo" src="{{ P.photo | relative_url }}" alt="{{ P.name[L] }}">{% endif %}
+  {%- assign f = site.static_files | where: "path", P.photo | first %}{%- if f %}<img class="pi-photo" src="{{ P.photo | relative_url }}" alt="{{ P.name[L] }}">{% endif %}
   <div>
     <h2 class="pi-name">{{ P.name[L] }}</h2>
     <p>{{ T.email }}：<a href="mailto:{{ P.email }}">{{ P.email }}</a></p>

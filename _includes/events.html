@@ -2,7 +2,7 @@
 <div class="cards">
 {%- for e in site.data.events.items %}
   <article class="card">
-    {%- if e.img != "" %}<img src="{{ e.img | relative_url }}" alt="" loading="lazy">{% endif %}
+    {%- assign f = site.static_files | where: "path", e.img | first %}{%- if f %}<img src="{{ e.img | relative_url }}" alt="" loading="lazy">{% endif %}
     <div class="card-body">
       <span class="date">{{ e.date }}</span>
       <h3>{% if e.url %}<a href="{{ e.url }}" target="_blank" rel="noopener">{{ e.title[L] }}</a>{% else %}{{ e.title[L] }}{% endif %}</h3>

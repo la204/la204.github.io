@@ -2,7 +2,7 @@
 <p><a class="more" href="{{ D.projects_url }}" target="_blank" rel="noopener">{{ T.projects }} →</a></p>
 {%- for h in D.highlights %}
 <article class="highlight">
-  {%- if h.img != "" %}<img src="{{ h.img | relative_url }}" alt="" loading="lazy">{% endif %}
+  {%- assign f = site.static_files | where: "path", h.img | first %}{%- if f %}<img src="{{ h.img | relative_url }}" alt="" loading="lazy">{% endif %}
   <div>
     <h3>{{ h.title }}</h3>
     <p>{{ h.summary[L] }}</p>

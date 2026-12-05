@@ -1,7 +1,5 @@
 # 實驗室成員。新增成員：複製一個「- name:」區塊貼在對應的組別下並修改。
 # 學生畢業時：把他從這裡刪除，加到 alumni.yml。
-banner: /assets/img/members/banner.jpg
-banner_src: https://sites.google.com/sitesv-images-rt/APXyLQcfygDhsFdffKKTVBKsygUjyLzom4NUQkjorzdFvAAx8i-Z6YSuzWSoOzEjcUeGXaflEqpnGGWlk0xL4igO9MeseWdGQjmsYgn9m6FDKVgpSv09fDpQEaRru0O1JXD0rkVslg8XdgvAa2XQKrQ_XVGQXX9YIPuPHETsV4pw3ENUDMkOeK5hZ6hfd2buHWWKTH2vypxrwx82wWoOWUG3niKnYVtJfu_Hib_e4WEl9-k=w1280
 
 groups:
   - title: { zh: 博士後研究員, en: Postdoctoral Researchers }
@@ -9,48 +7,39 @@ groups:
       - name: { zh: Chelliah Koventhan 博士, en: Dr. Chelliah Koventhan }
         topic: { zh: 超級電容、氣體感測材料、電化學, en: "Supercapacitors, gas-sensing materials, electrochemistry" }
         img: /assets/img/members/koventhan.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQfEZxV6eXSngXt6gMcbEhG0VqklMvFTgFdubknU3YN5ECoraZVd9G_dI2HwmzFHfyVNQ-NuXW01xbeIszAidoDGDf45taHeGVwOnRJVVeCcwn78FzDv9LluS5CINXhGYZQT8n82BA2fQ89v87dWggQETPguhNmveZsSXQJjUg06U6Mua7oTI2_CJ8_LTw3LW6cdTk7bncvdtxddC5m2mLBrYF45N7y3hVZF712J=w1280
       - name: { zh: 王治強 博士, en: Dr. 王治強 }
         topic: { zh: 高熵氧化物、光催化、功能性材料, en: "High-entropy oxides, photocatalysis, functional materials" }
         img: /assets/img/members/wang-zq.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQfykcIbCgz8symYkmF3p14BESQmErY7TgrOrsivLsilWNEFryOabROhqrueFgN0HyLx2uzkTNJEiATL-9gnbjc8zRKeXctUrTK2my8sHSiF5YPV4tT1PeqdCzLyAbgAEHibjuSOgGM25z8cSvSpip23xXCRkPKD2A_H7O0x4bGGJcPXcvGjBb-51fDGT7k6xh4gGesKBgeDwRrMyqyfrqNhC1gdThnE1dXHgBxQ=w1280
 
   - title: { zh: 碩士生（碩二）, en: "M.S. Students (2nd year)" }
     people:
       - name: { zh: 李恩, en: 李恩 }
         topic: { zh: 鋰離子篩材料開發, en: Development of lithium-ion sieve materials }
         img: /assets/img/members/li-en.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQfFsy60y92erjsjD6XZyNsM_PmmOp8MWuXrp-9NM3nYREpNtFVxS_Ep8fCwQpikk1q5XeUR_p9DojAiPNvRICVH3at65Dk-G-SkTz0HKEOR6glnYEPRj6F04fwLu1JzdW_CNkWFhjzwFVJdzUi7LikuZ40IiVvyDbeN36rQ8XxsQMZVFIuqAF8p6m9gYWsy66PZRlMMjXyvvPh4nDwhBL3BNPNDrcxvmmYkor11qmE=w1280
       - name: { zh: 陳婉柔, en: 陳婉柔 }
         topic: { zh: 高熵氧化物, en: High-entropy oxides }
         img: /assets/img/members/chen-wr.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQfSnqSeu-oDjy2csz_PTi1tsOz_zdb7REjE2wAR6ghWwnmt9oePOwU_HMswvDTij0Uw7etCS86OXah_P0U66rYhhn8ZNFNIrsp4yWL_slWweGBqAw1qw_dZPbnyymjoAxQCXgmHHUB2yB1obByrZNTzSu_XuAHGYHyecMzq0vLPwlKCsvVv5ozQi-oj_Z31EICULy5CvV_J9ah3UNvzCQCJ1PrtvqhAqpoC8aHA=w1280
 
   - title: { zh: 碩士生（碩一）, en: "M.S. Students (1st year)" }
     people:
       - name: { zh: Novlika, en: Novlika }
         topic: { zh: 超級電容, en: Supercapacitors }
         img: /assets/img/members/novlika.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQdTP5owD2HJTJ0ijCpOsqNd-E7KxT_mw8boTWL_Bz7avcE1AvQUHfnPHId9Q0gI9P0seT-PC9uCqtkm5LO7w1pmd9QEz2rg5aD7WyzN97QZDtrOunqnCqwX5vMO2CuddzcZPguv7URj07shwhB_B03poW0JV0j-2mg4tjoyqm69q8_P1JEc8Tq0V8Bp-0-H5DcMn7v7s4QGN4OArfVPQXRGVc92Zr6gC7gIhV9MFWI=w1280
       - name: { zh: 許品璿, en: 許品璿 }
         topic: { zh: 即將更新, en: To be updated }
         img: /assets/img/members/hsu-px.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQec22nKcJTDDeNowPSR36EMKC9XDV_MwtaX59poF5Jj31gsXlC8g-tKmKeqBjQ-UO_VL27y4TxjssnRwRz8Nn_2LtDCQqAWXQ_zXtonM5tDs7NULLm95PST-YrBg1I8nwSTzJ4gB9p2jdB8lsXsxbb9dteFjB9rM2fitT8lo08HPxCTb8vxg8_9ymVgP60zH8oGI-388zbD_C6gjhiEk7SFKt8XNy7DGNFGOCLraw4=w1280
       - name: { zh: 陳柏瑞, en: 陳柏瑞 }
         topic: { zh: 即將更新, en: To be updated }
         img: /assets/img/members/chen-br.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQe4Y6i4GH1uDlriXCs8NRn4kYtemA6ZrvHTcDW4SxsFxPKTfX4OZbpw6ftQ7Rji0vRjEL5cpiygwiXOpip4aWDfnRK9TTtlW7lMpWkqF4L_L3tSqEzo_g9KPCQdr6Js4ziEtwsGeKe0k-2bcyC0yjY5BdwmDTBmjw63AjHl1yGAAURU1XEGuLaZ3o6N_LWUp1kNHZLAreFlG1DzkGckeEpnQ8_iPglbyw83LvpW1IE=w1280
       - name: { zh: 邱彥銨, en: 邱彥銨 }
         topic: { zh: 即將更新, en: To be updated }
         img: /assets/img/members/chiu-ya.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQfggyXymbZps4xp9AbgYes-PMSmwbUvENS499G2RlJfbziWqNLBVFhMDuzI6NPBKajdjznX2VK5xDjJOZu1ic3RmnCJib9TO_rZk3bHHo2W3lgiNmpg9I-F1zGH8WW8T9kOnYnlCkDONuBp6iswmIy4K2zV9WNFDJCnhLrXOn053bj5KhLWTXdk93uviFS-3FNjGzjDqCoA747xEdeZf3cKtMtcbNLZPHtMkdWp=w1280
 
   - title: { zh: 碩士生, en: M.S. Student }
     people:
       - name: { zh: 郭慶宏, en: 郭慶宏 }
         topic: { zh: 超級電容, en: Supercapacitors }
         img: /assets/img/members/kuo-ch.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQczAFKBVJqNUdtfXeTe7e3R5uDnOWNIN3_aq9sCSSiCaGc1sgzbzFwZstM9xLp0evaV97_fUc54TfYIKouJ_6up2JR4TkvvqGVA-dDCxXC5kVGIYRFIawYfCZe9Q9EC2voRLdoUi9tlWrhKJFJkhtl5jLoMvHhdcHcWi2v8kzjBl1PJfhEd-l8q3lynALti0c6cn7SPa65q3FLZI5OlAgAk8LirykOEFVXaO0HZjJs=w1280
 
   - title: { zh: 專題生（大四）, en: "Undergraduate Researchers (Senior)" }
     people:
@@ -60,7 +49,6 @@ groups:
       - name: { zh: 顏已宸, en: 顏已宸 }
         topic: { zh: 中孔碳/高熵合金超級電容, en: Mesoporous carbon / high-entropy alloy supercapacitors }
         img: /assets/img/members/yen-yc.jpg
-        img_src: https://sites.google.com/sitesv-images-rt/APXyLQe5s5fcli2BNziYarF909TtcPs6SXwAHLAHf7tcG83kvJcrWE50eFeQgfyuDcwRbepAryR1ZW-NnQ6lRjvPJr22l0KcGSiVW79eInJYJtmh3kza04a6BmoJIINq9-oz903YYdrqKZSBq_56HAde-Onx4K8_Ux4HLapR36lg8SBOV3aV7w_h_BC-R5oTYvnwIj6yo_BW62wc_d5zAww6Oa8H6HM6Dm2DvM8t2H9wW-Q=w1280
       - name: { zh: 王興聖, en: 王興聖 }
         topic: { zh: 微型超級電容設計, en: Micro-supercapacitor design }
         img: ""

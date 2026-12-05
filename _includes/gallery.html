@@ -2,7 +2,7 @@
 <div class="cards">
 {%- for g in site.data.gallery.items %}
   <figure class="card">
-    {%- if g.img != "" %}<a href="{{ g.img | relative_url }}" target="_blank"><img src="{{ g.img | relative_url }}" alt="{{ g.caption[L] }}" loading="lazy"></a>{% endif %}
+    {%- assign f = site.static_files | where: "path", g.img | first %}{%- if f %}<a href="{{ g.img | relative_url }}" target="_blank"><img src="{{ g.img | relative_url }}" alt="{{ g.caption[L] }}" loading="lazy"></a>{% endif %}
     <figcaption class="card-body"><span class="date">{{ g.date }}</span><p>{{ g.caption[L] }}</p></figcaption>
   </figure>
 {%- endfor %}
