@@ -61,7 +61,7 @@ h3{font-size:1.05rem;margin:0 0 6px}
 .highlight img{border-radius:8px;width:100%;height:auto;align-self:start}
 .highlight:not(:has(img)){grid-template-columns:1fr}
 .highlight figure{margin:0}
-.highlight figure img{border:1px solid var(--line);background:#fff}
+.highlight figure img{border:1px solid var(--line);background:#fff;max-height:420px;width:auto;max-width:100%;margin:0 auto}
 .highlight figcaption{font-size:.82rem;color:var(--muted);margin-top:6px}
 .journal{color:var(--muted);font-style:italic;font-size:.9rem;margin:0 0 8px}
 

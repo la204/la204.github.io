@@ -84,14 +84,14 @@ highlights:
       en: "Mesoporous TiO2 templated by CMK-3, comparing photodeposition and synchronous Ag doping. CO2 photoreduction is governed by Lewis acid sites > Lewis base sites > carrier recombination; the optimized 1% synchronous Ag catalyst reaches 96% CH4 selectivity and 11× the yield of P25."
 
   - title: "Ordered mesoporous photocatalysts for CO2 photoreduction"
-    journal: "Journal of Materials Chemistry A 9 (2021) 26430 (Review)"
+    journal: "Journal of Materials Chemistry A 9 (2021) 26430 (Review, Cover Article)"
     year: "2021"
     url: "https://doi.org/10.1039/d1ta05643c"
-    img: "/assets/img/research/2021-ordered-mesoporous.jpg"
-    caption: { zh: "有序中孔材料的軟模板合成與孔洞結構示意圖", en: "Soft-template synthesis and pore structures of ordered mesoporous materials" }
+    img: "/assets/img/research/2021-jmca-cover.jpg"
+    caption: { zh: "Journal of Materials Chemistry A 封面（2021 年第 9 卷第 47 期）", en: "Cover of Journal of Materials Chemistry A, Vol. 9, Issue 47 (2021)" }
     summary:
-      zh: "回顧近二十年有序中孔光觸媒在 CO2 光還原的發展，涵蓋本質型與摻雜型中孔光觸媒、官能基與路易斯酸鹼修飾，以及與半導體、共觸媒和金屬錯合物的複合，並探討孔洞結構與反應機制。"
-      en: "A review of two decades of ordered mesoporous photocatalysts for CO2 photoreduction, covering intrinsic and doped materials, functional-group and Lewis acid/base decoration, and composites with semiconductors, co-catalysts and metal complexes, along with pore structures and reaction mechanisms."
+      zh: "本篇回顧有序中孔光觸媒於 CO2 光還原的發展，涵蓋本質型與摻雜型光觸媒、官能基與路易斯酸鹼修飾，以及與半導體、共觸媒和金屬錯合物的複合材料。"
+      en: "This review covers ordered mesoporous photocatalysts for CO2 photoreduction, from intrinsic and doped materials and functional-group or Lewis acid/base decoration to composites with semiconductors, co-catalysts and metal complexes."
 
   - title: "Review and prospects of microporous zeolite catalysts for CO2 photoreduction"
     journal: "Applied Materials Today 23 (2021) 101042 (Review)"
