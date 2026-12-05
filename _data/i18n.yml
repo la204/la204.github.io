@@ -1,0 +1,49 @@
+# 網站上的固定文字（選單、標題）。zh = 中文，en = English
+zh:
+  lab_name: 能源與功能材料實驗室
+  lab_sub: Energy & Functional Materials Laboratory
+  switch: English
+  nav:
+    home: 首頁
+    pi: 指導教授
+    publications: 論文發表
+    research: 研究成果
+    members: 實驗室成員
+    alumni: 畢業校友
+    gallery: 活動相簿
+    events: 研討會與活動
+  research_interests: 研究領域
+  experience: 經歷
+  awards: 獲獎與榮譽
+  email: 電子郵件
+  topic: 研究課題
+  read_paper: 閱讀論文
+  projects: 研究計畫列表
+  latest: 最新消息
+  more: 看更多
+  photos: 照片
+  footer: 國立臺灣師範大學 光電工程研究所 · 駱安亞教授實驗室
+en:
+  lab_name: Energy & Functional Materials Laboratory
+  lab_sub: 能源與功能材料實驗室
+  switch: 中文
+  nav:
+    home: Home
+    pi: Principal Investigator
+    publications: Publications
+    research: Research
+    members: Group Members
+    alumni: Alumni
+    gallery: Photo Gallery
+    events: Conferences & Events
+  research_interests: Research Interests
+  experience: Experience
+  awards: Awards & Honors
+  email: Email
+  topic: Research topic
+  read_paper: Read the paper
+  projects: Research project list
+  latest: Latest News
+  more: See more
+  photos: Photos
+  footer: Prof. An-Ya Lo's Lab · Institute of Electro-Optical Engineering, National Taiwan Normal University

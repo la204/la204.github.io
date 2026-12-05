@@ -1,0 +1,40 @@
+projects_url: https://arspb.nstc.gov.tw/NSCWebFront/modules/talentSearch/talentSearch.do?action=initRsm17new&rsNo=f83473e7824c47b190f7430aa8412099&LANG=chi
+banner: /assets/img/research/banner.jpg
+banner_src: https://sites.google.com/sitesv-images-rt/AMxu72uHUNWvXR_nO6M06iOQXWlVrhoBa3SyVW0CBslcXXckRIxafpnJLfD5lVjbedA_wKJ5ad3LvNBMAUxpHoiDE3B35ao8KKl41BCqi5rnZ_XI-mZWO7hOouzxAgwvrvXWzO016dTE965N-8MkzGyeyxZTLt6yffMbDj7y3B1g20FJ0y4mVBBglp1eY__LI8zHw7me2BkYdMiWkwGDvVsWJ2dATZvWYt4BuWQth-U5Qfc=w1280
+
+# 研究亮點：新的放最上面
+highlights:
+  - title: Defect-synergetic effect enhanced CO2 photoreduction efficiency of TiO2 nanostructures with Fe dopants
+    url: https://www.sciencedirect.com/science/article/abs/pii/S2213343724004810
+    img: /assets/img/research/fe-tio2.jpg
+    img_src: https://sites.google.com/sitesv-images-rt/AMxu72srlkMWoQKWkvc-XXabtEi5J2ECyYOEgS69L4LX-O0cMg-itEbDDh-W9wvt79xzatrVGP3JORddIrpsKmdA9gH9_qM4rZySOzy5pzk7ERpBgPYWRSeYBWP9XHbtjFbmRtDKfyojMRgnQMeesp2TcSsAx4Qtu_f_KzVcF81MuRVWvMhXdAd5OqAL6ggtElTxl5vK-1v4dervYRf0sS9oHmH83-5J9uBDn04K7YZfJ7A=w1280
+    summary:
+      zh: 摻雜鐵（最高 4 wt.%）的 TiO2 維持銳鈦礦結構，並使能隙變窄、載子壽命延長。2 wt.% Fe 樣品的 CO 與 CH4 產率分別約為商用 TiO2 的 1.3 倍與 3.1 倍。
+      en: Fe doping (up to 4 wt.%) keeps TiO2 in the anatase phase while narrowing the band gap and extending carrier lifetime. The 2 wt.% Fe sample yields about 1.3× more CO and 3.1× more CH4 than commercial TiO2.
+  - title: Morphology engineering of novel MnMoO4@NiMoO4 core-shell nanostructure as an electrode material for asymmetric supercapacitor device
+    url: https://authors.elsevier.com/a/1igXJ4x7R2k94O
+    img: /assets/img/research/mnmoo4-nimoo4.jpg
+    img_src: https://sites.google.com/sitesv-images-rt/AMxu72vO5TyVPpjCza-v_KeNhPfnVEFpH755F5i9jHaa-h6cEwfMjd1796Ha3geZsGiel0op-q4TaJJmCcpuvvqDAKJdLGsrO0FKVCG4Ljo3Om2toM6yaLh1ldz1YPjDmVWURNAMTdo4tH46_JM01MVvOmRhGhVsJOrGcV9Fo1IcgYwfp7Kel_Pr9GDVYCrhNHEtj1BJ7sEOB31WB_134dih15QOPisTXPbZCT9TNUZGJW8=w1280
+    summary:
+      zh: 在泡沫鎳上成長 MnMoO4@NiMoO4 核殼結構作為無黏著劑電極，組成的非對稱超級電容能量密度約 29 Wh/kg，循環 10,000 次後電容保持率約 90%。
+      en: A binder-free MnMoO4@NiMoO4 core-shell electrode grown on nickel foam gives an asymmetric supercapacitor with about 29 Wh/kg energy density and ~90% capacitance retention after 10,000 cycles.
+  - title: Effect of Ag-doping strategies on the Lewis acid/base behavior of mesoporous TiO2 photocatalyst and its performance in CO2 photoreduction
+    url: https://www.sciencedirect.com/science/article/pii/S2352940723000811
+    img: /assets/img/research/ag-tio2.jpg
+    img_src: https://sites.google.com/sitesv-images-rt/AMxu72sCx_GdDFibYMakuQbzoJpI4uawJxyfQXsKVJ2_CQ-hevo0FvBeErVnZ6ByVCDESta-dop2OeRQO0MtjaLCNohN8Bbk8rVoinhNAXQQZbh1MUtCSIlvRcAjyMFmumGMrGQMO0rIbGllGjcRI92RrDyo0Wb03BnNmjp4AMx6rgSuW6q925BwIi2dFh7XHaVBRYxEMDqQVOat74Lo15zH_0zf71VvK3yNeS5Aa-gfpJY=w1280
+    summary:
+      zh: 探討銀摻雜方式對中孔 TiO2 表面路易斯酸鹼性質的影響及其與 CO2 還原產物選擇性的關係。最佳的 1% Ag 摻雜觸媒 CH4 選擇性達 96%，產率約為商用 P25 的 11 倍。
+      en: How Ag-doping strategies tune the Lewis acid/base sites of mesoporous TiO2 and thereby the product selectivity of CO2 photoreduction. The optimized 1% Ag catalyst reaches 96% CH4 selectivity and about 11× the yield of commercial P25.
+  - title: Ordered mesoporous photocatalysts for CO2 photoreduction
+    url: https://pubs.rsc.org/en/content/articlehtml/2021/xx/d1ta05643c
+    img: /assets/img/research/ordered-mesoporous.jpg
+    img_src: https://sites.google.com/sitesv-images-rt/AMxu72tg4IAORzDOIo47zeAInru0quzqRH2d1bh4YmuxtFPwkWK3vXi_N-2AN0WUA1KQ9pmFLD2NH8fm1xQHEyd7AAeoJ6DC7nQRG-VSecXAVnT9H8OvuJyrBLEI2iRhVcIyuVf2dacrH48pZT6cxZfMhgUQvoPa4L_tlE9lNimd58UjRIG-BDWH-CyHcKv0aV3DnUprC0zZQZFO750oApCfAFcvDK2YkXEV9CH6S_IJjkw=w1280
+    summary:
+      zh: 即將更新。
+      en: To be updated.
+  - title: Review and prospects of microporous zeolite catalysts for CO2 photoreduction
+    url: https://www.sciencedirect.com/science/article/pii/S2352940721001074
+    img: ""
+    summary:
+      zh: 即將更新。
+      en: To be updated.

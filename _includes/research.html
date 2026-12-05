@@ -1,0 +1,12 @@
+{%- assign L = page.lang -%}{%- assign T = site.data.i18n[L] -%}{%- assign D = site.data.research -%}
+<p><a class="more" href="{{ D.projects_url }}" target="_blank" rel="noopener">{{ T.projects }} →</a></p>
+{%- for h in D.highlights %}
+<article class="highlight">
+  {%- if h.img != "" %}<img src="{{ h.img | relative_url }}" alt="" loading="lazy">{% endif %}
+  <div>
+    <h3>{{ h.title }}</h3>
+    <p>{{ h.summary[L] }}</p>
+    {%- if h.url %}<a class="more" href="{{ h.url }}" target="_blank" rel="noopener">{{ T.read_paper }} →</a>{% endif %}
+  </div>
+</article>
+{%- endfor %}

@@ -1,0 +1,65 @@
+# 畢業校友。學生畢業時，在對應年份的 names 加上名字即可；新的一年就新增一行 year。
+banner: /assets/img/alumni/banner.jpg
+banner_src: https://sites.google.com/sitesv-images-rt/APXyLQfExOr1kVcJuarsMjl-EpT09ezgobaNB_Cv0pfoD-vDRnuJPuUF5j7XuWRq5QhD8CqRG_hRBde8_CbtY_8WqI6f6GJH4jYZ6uWN6edp_DsUp-VCgTgNxZtpVdq5cWn_zQHPn79z8FMsg-MV9RrhVc4gtxcpcqI6EtUwEzCXNV_UgquJBMJkMj-GQK3kLYo3xJL7vXhNoyW_NQ2GYlHc49Y3dS4X1AJMqrSHz7M0bNM=w1280
+
+# 有照片的畢業生
+featured:
+  - name: 吳子朋
+    note: { zh: 研究生（2024 畢）, en: "M.S. (2024)" }
+    img: /assets/img/alumni/wu-zp.jpg
+    img_src: https://sites.google.com/sitesv-images-rt/APXyLQfp-kMjoG9gOLv9qtq2nlUJ2uvZ0MuyCbx6BV_CC1M2U2s6ENOJfPLksVD839OJfLYC6BPI0vC4ghm77tF_nkmd7bWtGzfgSzoKHpUUWIGipE6gUWlZdI9Wn4yPmebieFDbvSPzHQmCIhzlLtKM-8wDiZedg59uhQjCrZIHG-V9la_IRN5T2Ad7AKa_WmJceCtA8uzQ6g0rn3iLWvzlRs2EdaH3R3H1fxCraFA4J3U=w1280
+  - name: 周青怡
+    note: { zh: 研究生（2024 畢）, en: "M.S. (2024)" }
+    img: /assets/img/alumni/chou-qy.jpg
+    img_src: https://sites.google.com/sitesv-images-rt/APXyLQdT65Qt51oiHCxnw5i2QXFIIF9SdHZdzRyFaHzIkH_GBMhOhTcVqhb0Q7DxjAwo29dpVlA3lj068YQcBuLcVVxL_N8qQ9W3hGDtS3jZCrM8bAN06c_WUJwxx2rbumpoJr3DNmkyHhxEAjCguTZTso6--TMjXQ_63szlw9IrzG4EXgtnMu-47EosVD845MQPxxI32LD9bDPvqDQIbwOiE6Em4st5hlESX5hGNdom=w1280
+  - name: 江承桀
+    note: { zh: 研究生（2024 畢）, en: "M.S. (2024)" }
+    img: ""
+
+periods:
+  - place: { zh: 國立臺灣師範大學 NTNU, en: National Taiwan Normal University (NTNU) }
+    years: 2024–
+    groups: []
+
+  - place: { zh: 國立勤益科技大學 NCUT, en: National Chin-Yi University of Technology (NCUT) }
+    years: 2014–2024
+    groups:
+      - title: { zh: 博士後, en: Postdoctoral Researchers }
+        list:
+          - names: Lakshmanan Saravanan
+      - title: { zh: 碩士生, en: M.S. Students }
+        list:
+          - year: 2024
+            names: 周青怡、吳子朋、江承桀
+          - year: 2023
+            names: 李炫億、陳滺瑞
+          - year: 2022
+            names: 鐘宜辰、謝沛傑、陳鵬仁、許栢承
+          - year: 2021
+            names: 黃瑞發、楊宗翰
+          - year: 2020
+            names: 賴宜煒
+          - year: 2019
+            names: 張家嘉、翁瑚城、黃振庭
+          - year: 2018
+            names: 王富凱、張維倫、沈宗翰、Ade Julistian（艾思天）
+          - year: 2017
+            names: { zh: 吳家駒（共同指導）, en: "吳家駒 (co-advised)" }
+          - year: 2016
+            names: 林柏儒、許雲齊、林品文、賴芳羽
+      - title: { zh: 大學部專題生, en: Undergraduate Researchers }
+        list:
+          - names: 鄭承佐、呂偉梧、李育璇
+
+  - place: { zh: 逢甲大學 FCU, en: Feng Chia University (FCU) }
+    years: 2011–2014
+    groups:
+      - title: { zh: 碩士生, en: M.S. Students }
+        list:
+          - year: 2014
+            names: 鄭禦
+          - year: 2013
+            names: 黃致榮
+      - title: { zh: 大學部專題生, en: Undergraduate Researchers }
+        list:
+          - names: 陳筱涵、林怡蓉

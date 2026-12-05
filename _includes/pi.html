@@ -1,0 +1,24 @@
+{%- assign L = page.lang -%}{%- assign T = site.data.i18n[L] -%}{%- assign P = site.data.pi -%}
+<section class="pi-card">
+  {%- if P.photo != "" %}<img class="pi-photo" src="{{ P.photo | relative_url }}" alt="{{ P.name[L] }}">{% endif %}
+  <div>
+    <h2 class="pi-name">{{ P.name[L] }}</h2>
+    <p>{{ T.email }}：<a href="mailto:{{ P.email }}">{{ P.email }}</a></p>
+  </div>
+</section>
+<section>
+  <h2>{{ T.research_interests }}</h2>
+  <ul class="chips">{% for i in P.interests %}<li>{{ i[L] }}</li>{% endfor %}</ul>
+</section>
+<section>
+  <h2>{{ T.experience }}</h2>
+  <ul class="timeline">
+  {%- for x in P.experience %}
+    <li><strong>{{ x.title[L] }}</strong>{% if x.period != "" %} <span class="date">{{ x.period }}</span>{% endif %}<br>{{ x.org[L] }}</li>
+  {%- endfor %}
+  </ul>
+</section>
+<section>
+  <h2>{{ T.awards }}</h2>
+  <ul class="plain">{% for a in P.awards %}<li>{{ a[L] }}</li>{% endfor %}</ul>
+</section>

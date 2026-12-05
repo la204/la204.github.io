@@ -1,0 +1,58 @@
+name:
+  zh: 駱安亞 教授
+  en: Prof. An-Ya Lo
+email: aylo@ntnu.edu.tw
+photo: ""   # 之後可放教授照片，例如 /assets/img/pi.jpg
+
+interests:
+  - zh: 中孔材料
+    en: Mesoporous Materials
+  - zh: 高熵氧化物
+    en: High-entropy Oxides
+  - zh: 氣體感測材料
+    en: Gas-sensing Materials
+  - zh: 燃料電池（電催化劑）
+    en: Fuel Cells (electrocatalysts)
+  - zh: 超級電容（電極材料）
+    en: Supercapacitors (electrode materials)
+  - zh: 光觸媒
+    en: Photocatalysts
+
+experience:
+  - title: { zh: 教授, en: Professor }
+    period: 2024/2 –
+    org:
+      zh: 國立臺灣師範大學 光電工程研究所暨學士學位學程
+      en: Institute and Undergraduate Program of Electro-Optical Engineering, National Taiwan Normal University
+  - title: { zh: 教授, en: Professor }
+    period: ""
+    org:
+      zh: 國立勤益科技大學 化工與材料工程學系
+      en: Department of Chemical and Materials Engineering, National Chin-Yi University of Technology
+  - title: { zh: 訪問教授, en: Visiting Professor }
+    period: ""
+    org:
+      zh: 不列顛哥倫比亞大學 化學與生物工程學系
+      en: Chemical and Biological Engineering, University of British Columbia
+  - title: { zh: 助理教授, en: Assistant Professor }
+    period: ""
+    org:
+      zh: 逢甲大學 材料科學與工程學系
+      en: Department of Materials Science and Engineering, Feng Chia University
+  - title: { zh: 博士後研究, en: Postdoctoral Researcher }
+    period: ""
+    org:
+      zh: 中央研究院 原子與分子科學研究所
+      en: Institute of Atomic and Molecular Sciences, Academia Sinica
+
+awards:
+  - zh: 獲教育部委辦（國立成功大學主辦）大學雙語教師專業發展課程結業證書 Higher Education EMI Professional Development（2023-8-11）
+    en: Certificate, Higher Education EMI Professional Development, Ministry of Education (hosted by National Cheng Kung University) (2023-8-11)
+  - zh: 獲牛津大學全英授課培訓證書 English Medium Instruction Certificate for University Lecturers（2023-3-20）
+    en: English Medium Instruction Certificate for University Lecturers, University of Oxford (2023-3-20)
+  - zh: 獲 112 年度國科會補助研究獎勵（科技部獎勵特殊優秀人才獎勵）
+    en: NSTC Research Award for Outstanding Talent (2023)
+  - zh: 獲 104、105、106、107、109、110、111 年度國立勤益科技大學推動研究發展獎勵績優獎
+    en: Research Excellence Award, National Chin-Yi University of Technology (2015–2018, 2020–2022)
+  - zh: 獲劍橋全英授課培訓證書 Academic Teaching Excellence (ATE) English as the Medium of Instruction（2017-1-20）
+    en: Academic Teaching Excellence (ATE) – English as the Medium of Instruction, University of Cambridge (2017-1-20)

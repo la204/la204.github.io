@@ -1,0 +1,11 @@
+title: LA204
+description: 能源與功能材料實驗室 Energy & Functional Materials Laboratory
+# 若網址是 https://la204.github.io 則 baseurl 留空；若是 https://帳號.github.io/la204 則填 "/la204"
+baseurl: ""
+url: ""
+markdown: kramdown
+exclude:
+  - README.md
+  - scripts/
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,15 @@
+{%- assign L = page.lang -%}{%- assign T = site.data.i18n[L] -%}
+{%- for g in site.data.members.groups %}
+<section>
+  <h2>{{ g.title[L] }}</h2>
+  <div class="people">
+  {%- for m in g.people %}
+    <div class="person">
+      {%- if m.img != "" %}<img src="{{ m.img | relative_url }}" alt="{{ m.name[L] }}" loading="lazy">{% else %}<div class="avatar">{{ m.name[L] | slice: 0 }}</div>{% endif %}
+      <h3>{{ m.name[L] }}</h3>
+      <p><span class="label">{{ T.topic }}</span><br>{{ m.topic[L] }}</p>
+    </div>
+  {%- endfor %}
+  </div>
+</section>
+{%- endfor %}

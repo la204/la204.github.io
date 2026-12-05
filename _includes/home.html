@@ -1,0 +1,25 @@
+{%- assign L = page.lang -%}{%- assign T = site.data.i18n[L] -%}
+<section class="hero">
+  <p class="hero-kicker">LA204</p>
+  <h1>{{ T.lab_name }}</h1>
+  <p class="hero-sub">{{ T.lab_sub }}</p>
+  <p class="hero-pi">{{ site.data.pi.name[L] }}</p>
+</section>
+
+<section>
+  <h2>{{ T.research_interests }}</h2>
+  <ul class="chips">
+    {%- for i in site.data.pi.interests %}<li>{{ i[L] }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>{{ T.latest }}</h2>
+  <ul class="news">
+    {%- for e in site.data.events.items limit: 3 %}
+    <li><span class="date">{{ e.date }}</span> {% if e.url %}<a href="{{ e.url }}" target="_blank" rel="noopener">{{ e.title[L] }}</a>{% else %}{{ e.title[L] }}{% endif %}</li>
+    {%- endfor %}
+  </ul>
+  {%- assign ev = site.pages | where: "ref", "events" | where: "lang", L | first %}
+  <p><a class="more" href="{{ ev.url | relative_url }}">{{ T.more }} →</a></p>
+</section>

@@ -1,0 +1,50 @@
+{%- assign L = page.lang | default: "zh" -%}
+{%- assign T = site.data.i18n[L] -%}
+{%- if L == "zh" %}{% assign OTHER = "en" %}{% else %}{% assign OTHER = "zh" %}{% endif -%}
+{%- assign other_page = site.pages | where: "ref", page.ref | where: "lang", OTHER | first -%}
+<!DOCTYPE html>
+<html lang="{% if L == 'zh' %}zh-Hant{% else %}en{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.ref != "home" %}{{ T.nav[page.ref] }} · {% endif %}LA204 {{ T.lab_name }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="alternate" hreflang="{% if OTHER == 'zh' %}zh-Hant{% else %}en{% endif %}" href="{{ other_page.url | relative_url }}">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    {%- assign home = site.pages | where: "ref", "home" | where: "lang", L | first %}
+    <a class="brand" href="{{ home.url | relative_url }}">
+      <span class="brand-mark">LA204</span>
+      <span class="brand-text">{{ T.lab_name }}</span>
+    </a>
+    <div class="header-actions">
+      <a class="lang-switch" href="{{ other_page.url | relative_url }}">{{ T.switch }}</a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+    </div>
+  </div>
+  <nav class="site-nav">
+    <div class="wrap">
+    {%- for r in site.data.nav %}
+      {%- assign p = site.pages | where: "ref", r | where: "lang", L | first %}
+      <a href="{{ p.url | relative_url }}" {% if page.ref == r %}class="active"{% endif %}>{{ T.nav[r] }}</a>
+    {%- endfor %}
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+  {%- if page.ref != "home" %}<h1 class="page-title">{{ T.nav[page.ref] }}</h1>{% endif %}
+  {{ content }}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>{{ T.footer }}</p>
+    <p><a href="mailto:{{ site.data.pi.email }}">{{ site.data.pi.email }}</a></p>
+  </div>
+</footer>
+</body>
+</html>

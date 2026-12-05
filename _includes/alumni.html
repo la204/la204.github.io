@@ -1,0 +1,25 @@
+{%- assign L = page.lang -%}{%- assign D = site.data.alumni -%}
+{%- for per in D.periods %}{% if per.groups.size > 0 %}
+<section>
+  <h2>{{ per.place[L] }} <span class="date">{{ per.years }}</span></h2>
+  {%- for g in per.groups %}
+  <h3>{{ g.title[L] }}</h3>
+  <ul class="alumni-list">
+    {%- for row in g.list %}
+    <li>{% if row.year %}<span class="date">{{ row.year }}</span>{% endif %}{% if row.names[L] %}{{ row.names[L] }}{% else %}{{ row.names }}{% endif %}</li>
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+</section>
+{%- endif %}{% endfor %}
+<section>
+  <div class="people">
+  {%- for m in D.featured %}{% if m.img != "" %}
+    <div class="person">
+      <img src="{{ m.img | relative_url }}" alt="{{ m.name }}" loading="lazy">
+      <h3>{{ m.name }}</h3>
+      <p>{{ m.note[L] }}</p>
+    </div>
+  {%- endif %}{% endfor %}
+  </div>
+</section>
