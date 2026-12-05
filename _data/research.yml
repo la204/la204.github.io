@@ -74,25 +74,31 @@ highlights:
       en: "One-pot NiMoO4/CoMoO4 nanoflakes for electrochemical detection of the antipsychotic drug chlorpromazine, with a detection limit of 0.007 μM, validated in wastewater and urine samples."
 
   - title: "Effect of Ag-doping strategies on the Lewis acid/base behavior of mesoporous TiO2 photocatalyst and its performance in CO2 photoreduction"
+    journal: "Applied Materials Today 32 (2023) 101811"
     year: "2023"
-    url: "https://www.sciencedirect.com/science/article/pii/S2352940723000811"
-    img: ""
+    url: "https://doi.org/10.1016/j.apmt.2023.101811"
+    img: "/assets/img/research/2023-ag-tio2.jpg"
+    caption: { zh: "Ag 摻雜方式對 TiO2 光觸媒 CO2 光還原機制的影響示意圖", en: "Proposed effect of Ag-doping strategies on the CO2 photoreduction mechanism of TiO2" }
     summary:
-      zh: "探討銀摻雜方式對中孔 TiO2 表面路易斯酸鹼性質及 CO2 還原產物選擇性的影響。最佳的 1% Ag 觸媒 CH4 選擇性達 96%，產率約為商用 P25 的 11 倍。"
-      en: "How Ag-doping strategies tune Lewis acid/base sites of mesoporous TiO2 and CO2 photoreduction selectivity. The optimized 1% Ag catalyst reaches 96% CH4 selectivity and ~11× the yield of P25."
+      zh: "以 CMK-3 為模板製備中孔 TiO2，比較光沉積與同步摻雜兩種銀摻雜方式。發現影響 CO2 光還原的順序為路易斯酸位點 > 路易斯鹼位點 > 載子再結合速率；最佳的 1% 同步 Ag 摻雜觸媒 CH4 選擇性達 96%，產率為商用 P25 的 11 倍。"
+      en: "Mesoporous TiO2 templated by CMK-3, comparing photodeposition and synchronous Ag doping. CO2 photoreduction is governed by Lewis acid sites > Lewis base sites > carrier recombination; the optimized 1% synchronous Ag catalyst reaches 96% CH4 selectivity and 11× the yield of P25."
 
   - title: "Ordered mesoporous photocatalysts for CO2 photoreduction"
+    journal: "Journal of Materials Chemistry A 9 (2021) 26430 (Review)"
     year: "2021"
-    url: "https://pubs.rsc.org/en/content/articlehtml/2021/xx/d1ta05643c"
-    img: ""
+    url: "https://doi.org/10.1039/d1ta05643c"
+    img: "/assets/img/research/2021-ordered-mesoporous.jpg"
+    caption: { zh: "有序中孔材料的軟模板合成與孔洞結構示意圖", en: "Soft-template synthesis and pore structures of ordered mesoporous materials" }
     summary:
-      zh: "即將更新。"
-      en: "To be updated."
+      zh: "回顧近二十年有序中孔光觸媒在 CO2 光還原的發展，涵蓋本質型與摻雜型中孔光觸媒、官能基與路易斯酸鹼修飾，以及與半導體、共觸媒和金屬錯合物的複合，並探討孔洞結構與反應機制。"
+      en: "A review of two decades of ordered mesoporous photocatalysts for CO2 photoreduction, covering intrinsic and doped materials, functional-group and Lewis acid/base decoration, and composites with semiconductors, co-catalysts and metal complexes, along with pore structures and reaction mechanisms."
 
   - title: "Review and prospects of microporous zeolite catalysts for CO2 photoreduction"
+    journal: "Applied Materials Today 23 (2021) 101042 (Review)"
     year: "2021"
-    url: "https://www.sciencedirect.com/science/article/pii/S2352940721001074"
-    img: ""
+    url: "https://doi.org/10.1016/j.apmt.2021.101042"
+    img: "/assets/img/research/2021-zeolite-review.jpg"
+    caption: { zh: "沸石光觸媒的各種結構配置", en: "Configurations of zeolite-based photocatalysts" }
     summary:
-      zh: "即將更新。"
-      en: "To be updated."
+      zh: "回顧微孔沸石光觸媒於 CO2 光還原的最新進展與展望，整理七種主要配置，包括骨架上的單一陽離子或雜原子、孔穴中的金屬與金屬氧化物團簇、表面分散的奈米粒子，以及與高分子半導體的整合。"
+      en: "A review of microporous zeolite photocatalysts for CO2 photoreduction, organizing seven major configurations: single heterocations or heteroatoms in the framework, metal and metal-oxide clusters in the cages, surface-dispersed nanoparticles, and integration with polymeric semiconductors."
