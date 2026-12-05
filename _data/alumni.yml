@@ -21,10 +21,14 @@ periods:
           - names: { zh: 王治強（現任逢甲大學材料科學與工程學系助理教授）, en: "王治強 (now Assistant Professor, Department of Materials Science and Engineering, Feng Chia University)" }
       - title: { zh: 碩士生, en: M.S. Students }
         list:
-          - names: 李恩、陳婉柔、陳柏瑞、邱彥銨、林婕鈺、Novlika、郭慶宏
+          - year: 2026
+            names: 陳柏瑞、邱彥銨、林婕鈺
+          - year: 2025
+            names: 李恩、陳婉柔、Novlika、郭慶宏
       - title: { zh: 大學部專題生, en: Undergraduate Researchers }
         list:
-          - names: 陳宥宏、顏已宸、王興聖
+          - year: 2025
+            names: 陳宥宏、顏已宸、王興聖
 
   - place: { zh: 國立勤益科技大學 NCUT, en: National Chin-Yi University of Technology (NCUT) }
     years: 2014–2024
