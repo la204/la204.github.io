@@ -23,7 +23,7 @@ img{max-width:100%;display:block}
 .menu-toggle{display:none;background:none;border:0;font-size:1.4rem;cursor:pointer;color:var(--ink)}
 .site-nav{border-top:1px solid var(--line)}
 .site-nav .wrap{display:flex;flex-wrap:wrap;gap:4px}
-.site-nav a{color:var(--muted);padding:10px 12px;font-size:.95rem;border-bottom:2px solid transparent}
+.site-nav a{color:var(--muted);padding:10px 9px;font-size:.95rem;border-bottom:2px solid transparent}
 .site-nav a:hover{color:var(--ink);text-decoration:none}
 .site-nav a.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
 
@@ -80,6 +80,7 @@ h3{font-size:1.05rem;margin:0 0 6px}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card-body{padding:14px 18px}
 .card-body p{margin:4px 0 0}
+.facilities .card img{aspect-ratio:1/1}
 
 .site-footer{border-top:1px solid var(--line);background:var(--card);color:var(--muted);font-size:.9rem;padding:20px 0}
 .site-footer p{margin:4px 0}
