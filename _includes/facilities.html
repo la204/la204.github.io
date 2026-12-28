@@ -1,0 +1,17 @@
+{%- assign L = page.lang -%}{%- assign D = site.data.facilities -%}
+<p>{{ D.intro[L] }}</p>
+{%- for g in D.groups %}
+<h2>{{ g.title[L] }}</h2>
+<div class="cards facilities">
+{%- for i in g.items %}
+  <article class="card">
+    {%- assign f = site.static_files | where: "path", i.img | first %}{%- if f %}<a href="{{ i.img | relative_url }}" target="_blank"><img src="{{ i.img | relative_url }}" alt="{{ i.name[L] }}" loading="lazy"{% if i.pos %} style="object-position:{{ i.pos }}"{% endif %}></a>{% endif %}
+    <div class="card-body">
+      <h3>{{ i.name[L] }}</h3>
+      {%- if i.model and i.model != "" %}<span class="date">{{ i.model }}</span>{% endif %}
+      <p>{{ i.desc[L] }}</p>
+    </div>
+  </article>
+{%- endfor %}
+</div>
+{%- endfor %}

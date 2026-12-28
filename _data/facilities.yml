@@ -1,0 +1,110 @@
+# 研究設施：每個 group 是一個分類，items 為該分類的設備
+# model 為廠牌與型號（可留空）；pos 可調整縮圖顯示的位置（CSS object-position）
+intro:
+  zh: 本實驗室具備從材料合成、熱處理到電化學測試與產物分析的研究設備，支援中孔材料、觸媒、電極與感測材料等研究。
+  en: Our lab is equipped for the full workflow from materials synthesis and heat treatment to electrochemical testing and product analysis, supporting our work on mesoporous materials, catalysts, electrodes and sensing materials.
+
+groups:
+  - title: { zh: 電化學測試, en: Electrochemical Testing }
+    items:
+      - name: { zh: 電化學產氨系統, en: Electrochemical Ammonia Synthesis System }
+        model: Admiral Instruments Squidstat Plus
+        desc:
+          zh: 由恆電位／恆電流儀（具交流阻抗 FRA 功能）、流動式電解槽與蠕動幫浦組成，用於電催化產氨反應的測試。
+          en: A potentiostat/galvanostat with FRA (impedance) capability, a flow electrolyzer and a peristaltic pump, used to test electrocatalytic ammonia synthesis.
+        img: /assets/img/facilities/electrochemical-ammonia.jpg
+        pos: 27% 50%
+      - name: { zh: 電化學分析儀, en: Electrochemical Analyzer }
+        model: CH Instruments
+        desc:
+          zh: 用於電極材料與觸媒的電化學量測，例如循環伏安法。
+          en: For electrochemical measurements of electrode materials and catalysts, such as cyclic voltammetry.
+        img: /assets/img/facilities/chi.jpg
+        pos: 100% 50%
+
+  - title: { zh: 成分與產物分析, en: Chemical & Product Analysis }
+    items:
+      - name: { zh: 氣相層析儀（GC）, en: Gas Chromatograph (GC) }
+        model: Agilent 8860 GC System
+        desc:
+          zh: 分離並定量氣體與揮發性產物，配有自動進樣器。
+          en: Separates and quantifies gases and volatile products; fitted with an autosampler.
+        img: /assets/img/facilities/gc.jpg
+        pos: 50% 7%
+      - name: { zh: 離子層析儀（IC）, en: Ion Chromatograph (IC) }
+        model: Sykam S 155 Plus
+        desc:
+          zh: 分離並定量水溶液中的離子。
+          en: Separates and quantifies ions in aqueous samples.
+        img: /assets/img/facilities/ic.jpg
+
+  - title: { zh: 熱處理與高溫合成, en: Heat Treatment & High-temperature Synthesis }
+    items:
+      - name: { zh: 高溫管狀爐與流量控制器, en: Tube Furnace with Mass Flow Controllers }
+        model: Deng Yng D-55 / Protec PC-540
+        desc:
+          zh: 可在控制氣氛與氣體流量下進行煅燒、碳化或還原等熱處理。
+          en: Calcination, carbonization, reduction and other heat treatments under controlled atmosphere and gas flow.
+        img: /assets/img/facilities/tube-furnace-mfc.jpg
+        pos: 56% 50%
+      - name: { zh: 高溫爐, en: Muffle Furnace }
+        model: Deng Yng DF303
+        desc:
+          zh: 用於粉體與陶瓷材料的煅燒及熱處理。
+          en: For calcination and heat treatment of powders and ceramic materials.
+        img: /assets/img/facilities/muffle-furnace.jpg
+        pos: 50% 78%
+      - name: { zh: 循環烘箱, en: Circulation Oven }
+        model: Deng Yng DO60
+        desc:
+          zh: 以熱風循環均勻加熱，用於樣品與器皿的乾燥。
+          en: Circulating hot air provides even heating for drying samples and labware.
+        img: /assets/img/facilities/circulation-oven.jpg
+        pos: 50% 55%
+
+  - title: { zh: 樣品製備, en: Sample Preparation }
+    items:
+      - name: { zh: 行星型球磨機, en: Planetary Ball Mill }
+        model: KINTEK KT-P4000
+        desc:
+          zh: 用於粉體的研磨、細化與均勻混合。
+          en: For grinding, refining and homogeneously mixing powders.
+        img: /assets/img/facilities/planetary-ball-mill.jpg
+        pos: 67% 50%
+      - name: { zh: 離心機, en: Centrifuge }
+        model: HsiangTai
+        desc:
+          zh: 用於固液分離，以及產物的清洗與收集。
+          en: For solid–liquid separation and for washing and collecting products.
+        img: /assets/img/facilities/centrifuge.jpg
+      - name: { zh: 超音波震盪機, en: Ultrasonic Cleaner }
+        model: Delta DC100H
+        desc:
+          zh: 用於樣品分散、漿料配製與器皿清洗，具加熱功能。
+          en: For dispersing samples, preparing inks and cleaning labware, with a heating function.
+        img: /assets/img/facilities/ultrasonic-cleaner.jpg
+        pos: 58% 50%
+      - name: { zh: 磁石攪拌恆溫水槽, en: Stirring Water Bath }
+        model: Fargo MS-211 / Newlab KD-2
+        desc:
+          zh: 六組可獨立調速的磁石攪拌，搭配溫度控制器，可同時進行多組恆溫合成。
+          en: Six independently adjustable magnetic stirrers with a temperature controller, for running several temperature-controlled syntheses in parallel.
+        img: /assets/img/facilities/stirring-water-bath.jpg
+        pos: 42% 50%
+
+  - title: { zh: 基礎支援設備, en: Support Equipment }
+    items:
+      - name: { zh: 超純水製造機, en: Ultrapure Water System }
+        model: Lotun Technic Purity
+        desc:
+          zh: 供應合成、電解液配製與分析所需的超純水，並即時監測水質。
+          en: Supplies ultrapure water for synthesis, electrolytes and analysis, with real-time quality monitoring.
+        img: /assets/img/facilities/ultrapure-water.jpg
+        pos: 50% 10%
+      - name: { zh: 冷水機, en: Chiller }
+        model: ""
+        desc:
+          zh: 提供循環冷卻水，為實驗裝置控溫。
+          en: Provides circulating cooling water for temperature control of experimental setups.
+        img: /assets/img/facilities/chiller.jpg
+        pos: 50% 35%
