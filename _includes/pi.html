@@ -8,8 +8,9 @@
 </section>
 <section>
   <h2>{{ T.research_interests }}</h2>
-  <ul class="chips">{% for i in P.interests %}<li>{{ i[L] }}</li>{% endfor %}</ul>
+  {% include interests.html %}
 </section>
+<div class="split">
 <section>
   <h2>{{ T.experience }}</h2>
   <ul class="timeline">
@@ -20,5 +21,6 @@
 </section>
 <section>
   <h2>{{ T.awards }}</h2>
-  <ul class="plain">{% for a in P.awards %}<li>{{ a[L] }}</li>{% endfor %}</ul>
+  <ul class="awards">{% for a in P.awards %}<li>{{ a[L] }}</li>{% endfor %}</ul>
 </section>
+</div>

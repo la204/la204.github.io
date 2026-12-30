@@ -1,5 +1,5 @@
 {%- assign L = page.lang -%}{%- assign D = site.data.publications -%}
 <p>{{ D.intro[L] }}</p>
 <div class="link-cards">
-  {%- for l in D.links %}<a class="link-card" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }} →</a>{% endfor %}
+  {%- for l in D.links %}<a class="link-card" href="{{ l.url }}" target="_blank" rel="noopener"><span>{{ l.name }}</span><span aria-hidden="true">→</span></a>{% endfor %}
 </div>

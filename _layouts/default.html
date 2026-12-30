@@ -9,10 +9,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.ref != "home" %}{{ T.nav[page.ref] }} · {% endif %}LA204 {{ T.lab_name }}</title>
   <meta name="description" content="{{ site.description }}">
+  <meta name="theme-color" content="#ffc933">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Outfit:wght@400;600;800&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="alternate" hreflang="{% if OTHER == 'zh' %}zh-Hant{% else %}en{% endif %}" href="{{ other_page.url | relative_url }}">
 </head>
-<body>
+<body class="page-{{ page.ref }}">
 <header class="site-header">
   <div class="wrap header-inner">
     {%- assign home = site.pages | where: "ref", "home" | where: "lang", L | first %}
@@ -22,28 +26,43 @@
     </a>
     <div class="header-actions">
       <a class="lang-switch" href="{{ other_page.url | relative_url }}">{{ T.switch }}</a>
-      <button class="menu-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.body.classList.toggle('nav-open'))">☰</button>
     </div>
   </div>
   <nav class="site-nav">
     <div class="wrap">
     {%- for r in site.data.nav %}
       {%- assign p = site.pages | where: "ref", r | where: "lang", L | first %}
-      <a href="{{ p.url | relative_url }}" {% if page.ref == r %}class="active"{% endif %}>{{ T.nav[r] }}</a>
+      <a href="{{ p.url | relative_url }}" {% if page.ref == r %}class="active" aria-current="page"{% endif %}>{{ T.nav[r] }}</a>
     {%- endfor %}
     </div>
   </nav>
 </header>
 
-<main class="wrap">
-  {%- if page.ref != "home" %}<h1 class="page-title">{{ T.nav[page.ref] }}</h1>{% endif %}
+<main>
+{%- if page.ref == "home" %}
   {{ content }}
+{%- else %}
+  <div class="page-head"><div class="wrap"><h1>{{ T.nav[page.ref] }}</h1></div></div>
+  <div class="wrap page-body">
+  {{ content }}
+  </div>
+{%- endif %}
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>{{ T.footer }}</p>
-    <p><a href="mailto:{{ site.data.pi.email }}">{{ site.data.pi.email }}</a></p>
+    <div>
+      <p class="footer-name">LA204 {{ T.lab_name }}</p>
+      <p>{{ T.footer }}</p>
+      <p><a href="mailto:{{ site.data.pi.email }}">{{ site.data.pi.email }}</a></p>
+    </div>
+    <ul>
+    {%- for r in site.data.nav %}
+      {%- assign p = site.pages | where: "ref", r | where: "lang", L | first %}
+      <li><a href="{{ p.url | relative_url }}">{{ T.nav[r] }}</a></li>
+    {%- endfor %}
+    </ul>
   </div>
 </footer>
 </body>

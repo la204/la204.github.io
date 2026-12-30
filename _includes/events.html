@@ -1,5 +1,5 @@
 {%- assign L = page.lang -%}
-<div class="cards">
+<div class="cards events">
 {%- for e in site.data.events.items %}
   <article class="card">
     {%- assign f = site.static_files | where: "path", e.img | first %}{%- if f %}<img src="{{ e.img | relative_url }}" alt="" loading="lazy">{% endif %}
