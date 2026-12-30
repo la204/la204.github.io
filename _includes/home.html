@@ -1,25 +1,57 @@
 {%- assign L = page.lang -%}{%- assign T = site.data.i18n[L] -%}
+{%- assign rs = site.pages | where: "ref", "research" | where: "lang", L | first -%}
+{%- assign ev = site.pages | where: "ref", "events" | where: "lang", L | first -%}
+{%- assign ga = site.pages | where: "ref", "gallery" | where: "lang", L | first -%}
 <section class="hero">
-  <p class="hero-kicker">LA204</p>
-  <h1>{{ T.lab_name }}</h1>
-  <p class="hero-sub">{{ T.lab_sub }}</p>
-  <p class="hero-pi">{{ site.data.pi.name[L] }}</p>
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="hero-kicker">LA204</p>
+      <h1>{{ T.lab_name }}</h1>
+      <p class="hero-sub">{{ T.lab_sub }}</p>
+      <p class="hero-pi">{{ site.data.pi.name[L] }}</p>
+    </div>
+    <img class="hero-art" src="{{ '/assets/img/hero.svg' | relative_url }}" alt="" width="760" height="640">
+  </div>
 </section>
 
-<section>
+<section class="wrap band">
   <h2>{{ T.research_interests }}</h2>
-  <ul class="chips">
-    {%- for i in site.data.pi.interests %}<li>{{ i[L] }}</li>{% endfor %}
-  </ul>
+  {% include interests.html %}
 </section>
 
-<section>
-  <h2>{{ T.latest }}</h2>
-  <ul class="news">
-    {%- for e in site.data.events.items limit: 3 %}
-    <li><span class="date">{{ e.date }}</span> {% if e.url %}<a href="{{ e.url }}" target="_blank" rel="noopener">{{ e.title[L] }}</a>{% else %}{{ e.title[L] }}{% endif %}</li>
+<section class="band band-teal">
+  <div class="wrap">
+    <h2>{{ T.nav.research }}</h2>
+    <div class="cards papers">
+    {%- for h in site.data.research.highlights limit: 3 %}
+      <a class="card" href="{{ rs.url | relative_url }}#{{ h.title | slugify }}">
+        {%- assign f = site.static_files | where: "path", h.img | first %}{%- if f %}<img src="{{ h.img | relative_url }}" alt="{{ h.caption[L] }}" loading="lazy">{% endif %}
+        <div class="card-body">
+          <span class="date">{{ h.year }}</span>
+          <h3>{{ h.title }}</h3>
+        </div>
+      </a>
     {%- endfor %}
-  </ul>
-  {%- assign ev = site.pages | where: "ref", "events" | where: "lang", L | first %}
-  <p><a class="more" href="{{ ev.url | relative_url }}">{{ T.more }} →</a></p>
+    </div>
+    <p><a class="more" href="{{ rs.url | relative_url }}">{{ T.more }} →</a></p>
+  </div>
+</section>
+
+<section class="wrap band home-last">
+  <div>
+    <h2>{{ T.latest }}</h2>
+    <ul class="news">
+      {%- for e in site.data.events.items limit: 3 %}
+      <li><span class="date">{{ e.date }}</span> {% if e.url %}<a href="{{ e.url }}" target="_blank" rel="noopener">{{ e.title[L] }}</a>{% else %}<span>{{ e.title[L] }}</span>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+    <p><a class="more" href="{{ ev.url | relative_url }}">{{ T.more }} →</a></p>
+  </div>
+  {%- assign g = site.data.gallery.items | first %}{%- assign f = site.static_files | where: "path", g.img | first %}
+  {%- if f %}
+  <a class="home-photo" href="{{ ga.url | relative_url }}">
+    <img src="{{ g.img | relative_url }}" alt="" loading="lazy">
+    <span>{{ g.caption[L] }}</span>
+  </a>
+  {%- endif %}
 </section>

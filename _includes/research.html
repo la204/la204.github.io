@@ -1,7 +1,7 @@
 {%- assign L = page.lang -%}{%- assign T = site.data.i18n[L] -%}{%- assign D = site.data.research -%}
 <p><a class="more" href="{{ D.projects_url }}" target="_blank" rel="noopener">{{ T.projects }} →</a></p>
 {%- for h in D.highlights %}
-<article class="highlight">
+<article class="highlight" id="{{ h.title | slugify }}">
   {%- assign f = site.static_files | where: "path", h.img | first %}{%- if f %}
   <figure>
     <a href="{{ h.img | relative_url }}" target="_blank"><img src="{{ h.img | relative_url }}" alt="{{ h.caption[L] }}" loading="lazy"></a>

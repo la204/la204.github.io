@@ -4,19 +4,26 @@ name:
 email: aylo@ntnu.edu.tw
 photo: ""   # 之後可放教授照片，例如 /assets/img/pi.jpg
 
+# icon：色塊上的圖示，可用 pores / oxide / gas / fuelcell / capacitor / photocatalyst，可省略
 interests:
   - zh: 中孔材料
     en: Mesoporous Materials
+    icon: pores
   - zh: 高熵氧化物
     en: High-entropy Oxides
+    icon: oxide
   - zh: 氣體感測材料
     en: Gas-sensing Materials
+    icon: gas
   - zh: 燃料電池（電催化劑）
     en: Fuel Cells (electrocatalysts)
+    icon: fuelcell
   - zh: 超級電容（電極材料）
     en: Supercapacitors (electrode materials)
+    icon: capacitor
   - zh: 光觸媒
     en: Photocatalysts
+    icon: photocatalyst
 
 experience:
   - title: { zh: 教授, en: Professor }

@@ -20,6 +20,8 @@
 
 照片放在 `assets/img/`。
 
+整站配色集中在 `assets/css/style.css` 最上面的 `:root`；首頁插圖是 `assets/img/hero.svg`；研究領域色塊的圖示由 `_data/pi.yml` 的 `icon` 決定。首頁會自動顯示最新 3 篇研究成果和最新 1 張相簿照片。
+
 ## 常見更新
 
 - **新成員**：在 `members.yml` 對應組別下新增一筆。
