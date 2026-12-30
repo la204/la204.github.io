@@ -10,7 +10,7 @@
 <polygon points="120,120 175,90 390,430 250,470" fill="#ffeaa0" opacity="0.75"/>
 <polygon points="215,120 262,90 560,430 440,470" fill="#ffeaa0" opacity="0.55"/>
 <polygon points="290,120 318,90 690,430 610,470" fill="#ffeaa0" opacity="0.4"/>
-<circle cx="170" cy="105" r="150" fill="#ffdc6b"/><circle cx="170" cy="105" r="104" fill="url(#s)"/>
+<circle cx="170" cy="138" r="134" fill="#ffdc6b"/><circle cx="170" cy="138" r="98" fill="url(#s)"/>
 <polygon points="630.6,500.3 631.9,564.4 749.9,502.4 748.6,438.3" fill="#0a5c61" stroke="#0a5c61" stroke-width="1" stroke-linejoin="round"/>
 <polygon points="576.2,456.9 630.6,500.3 748.6,438.3 694.2,394.9" fill="url(#t)" stroke="#0a5c61" stroke-width="1" stroke-linejoin="round"/>
 <polygon points="574.9,392.9 576.2,456.9 694.2,394.9 692.9,330.9" fill="#0a5c61" stroke="#0a5c61" stroke-width="1" stroke-linejoin="round"/>
